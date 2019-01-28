@@ -1,1 +1,1 @@
-Welcome to the Interactive-GroupSpace wiki!
+Willkommen in unserem Projekt "interactive Group Space"
