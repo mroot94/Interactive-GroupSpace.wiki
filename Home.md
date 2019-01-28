@@ -1,4 +1,4 @@
-#Willkommen im Git des "Interactive Group Space"!!!
+# Willkommen im Git des "Interactive Group Space"!!!
 
 ![](https://www.zdnet.de/wp-content/uploads/2017/02/xperia_touch.png)
 
