@@ -1,1 +1,1 @@
-![](https://gadgetpilipinas.net/wp-content/uploads/2018/04/xperia_touch_1.png)
+![](https://www.zdnet.de/wp-content/uploads/2017/02/xperia_touch.png)
