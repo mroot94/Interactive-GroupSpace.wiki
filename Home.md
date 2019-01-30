@@ -1,7 +1,5 @@
 # "Interactive Group Space"!!!
 
-![](https://www.zdnet.de/wp-content/uploads/2017/02/xperia_touch.png)
-
 ![](https://github.com/mroot94/Interactive-GroupSpace/blob/master/IMG_3830.jpg?raw=true)
 
 Im Rahmen unseres Master-Studiums haben wir die Vorlesung "Internet of things" belegt. Um zum einen das Gelernte zu vertiefen und zum anderen die Forschung am HHZ weiterzubringen, wurde ein zweitägiger Hackathon veranstaltet. Das übergeordnete Hauptziel war es, die Lehre und das Lernen am HHZ zu verbessern, indem verschiedene Methodiken und Technologien aus IoT angewendet werden sollen.
