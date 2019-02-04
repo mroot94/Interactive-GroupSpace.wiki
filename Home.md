@@ -1,4 +1,4 @@
-# "Interactive Group Space"!!!
+# Interactive Group Space
 
 ![](https://github.com/mroot94/Interactive-GroupSpace/blob/master/IMG_3830.jpg?raw=true)
 
